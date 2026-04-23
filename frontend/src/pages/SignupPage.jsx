@@ -58,7 +58,22 @@ const SignupPage = () => {
             <input className="w-full border border-white/30 bg-white/10 p-2.5 rounded-sm placeholder:text-slate-300" placeholder="Email" onChange={(e) => setForm({ ...form, email: e.target.value })} />
             <input className="w-full border border-white/30 bg-white/10 p-2.5 rounded-sm placeholder:text-slate-300" placeholder="Password" type="password" onChange={(e) => setForm({ ...form, password: e.target.value })} />
             <input className="w-full border border-white/30 bg-white/10 p-2.5 rounded-sm placeholder:text-slate-300" placeholder="Student ID" onChange={(e) => setForm({ ...form, studentId: e.target.value })} />
-            <input className="w-full border border-white/30 bg-white/10 p-2.5 rounded-sm placeholder:text-slate-300" placeholder="Course" onChange={(e) => setForm({ ...form, course: e.target.value })} />
+            <select 
+              className="w-full border border-white/30 bg-white/10 p-2.5 rounded-sm text-white [&>option]:bg-slate-800" 
+              onChange={(e) => setForm({ ...form, course: e.target.value })}
+              value={form.course}
+            >
+              <option value="" disabled>Select Course</option>
+              <option value="BTECH">BTECH</option>
+              <option value="BCA">BCA</option>
+              <option value="MCA">MCA</option>
+              <option value="BBA">BBA</option>
+              <option value="MBA">MBA</option>
+              <option value="BCOM">BCOM</option>
+              <option value="B-PHARMA">B-PHARMA</option>
+              <option value="NURSING">NURSING</option>
+              <option value="MTECH">MTECH</option>
+            </select>
             <input className="w-full border border-white/30 bg-white/10 p-2.5 rounded-sm file:mr-3 file:border-0 file:bg-blue-600 file:text-white file:px-3 file:py-1 file:rounded-sm file:cursor-pointer" type="file" onChange={(e) => setForm({ ...form, profilePicture: e.target.files[0] })} />
             <button className="w-full bg-blue-600 text-white p-2.5 rounded-sm font-semibold hover:bg-blue-700 transition-colors">Create Account</button>
           </form>
