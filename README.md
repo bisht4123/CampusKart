@@ -72,7 +72,3 @@ npm run dev
 ## 🤝 Contributing
 
 Contributions are welcome! Feel free to open issues or submit pull requests to improve the platform.
-
-## 📄 License
-
-This project is licensed under the ISC License.
